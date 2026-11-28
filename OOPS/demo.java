@@ -257,9 +257,9 @@ package OOPS;
 
 public class demo{
    public static void main(String a[]){
-      Calc obj=new Calc();
-      int r1=obj.add(12,5);
-      int r2=obj.sub(43,5);
+      // Calc obj=new Calc();
+      // int r1=obj.add(12,5);
+      // int r2=obj.sub(43,5);
 
    }
 }
