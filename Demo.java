@@ -42,6 +42,14 @@
 //     obj.show();
 //   }
 // }
+
+class YashException extends RuntimeException{
+ 
+  public YashException(String string) {
+    
+    super(string);
+  }
+}
 public class Demo{
   public static void main(String s[]){
     int i=0;
@@ -53,13 +61,15 @@ public class Demo{
       j=18/i;
       System.out.println(nums[3]);
       System.out.println(nums[5]);
+      if(j==0)      
+        throw new YashException("i don't want to print this");
+      
     }
-    catch(ArithmeticException e){
-      System.out.println("cannot divide");
+    catch(YashException e){
+      j=18/1;
+      System.out.println("cannot divide cause you know");
     }
-    catch(ArrayIndexOutOfBoundsException e){
-      System.out.println("stay in your limit");
-    }
+  
     catch(Exception e){
       System.out.println("no possible"+ e);
     }
