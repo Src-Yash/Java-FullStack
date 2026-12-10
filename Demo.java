@@ -1,4 +1,6 @@
 
+
+
 // enum Status{
 //   Running, Failed, Pending, Success;
 // }
@@ -43,38 +45,52 @@
 //   }
 // }
 
-class YashException extends RuntimeException{
+// class YashException extends RuntimeException{
  
-  public YashException(String string) {
+//   public YashException(String string) {
     
-    super(string);
-  }
-}
-public class Demo{
-  public static void main(String s[]){
-    int i=0;
-    int j=0;
-    int nums[]=new int[5];
+//     super(string);
+//   }
+// }
+// public class Demo{
+//   public static void main(String s[]){
+//     int i=0;
+//     int j=0;
+//     int nums[]=new int[5];
 
 
-    try{
-      j=18/i;
-      System.out.println(nums[3]);
-      System.out.println(nums[5]);
-      if(j==0)      
-        throw new YashException("i don't want to print this");
+//     try{
+//       j=18/i;
+//       System.out.println(nums[3]);
+//       System.out.println(nums[5]);
+//       if(j==0)      
+//         throw new YashException("i don't want to print this");
       
-    }
-    catch(YashException e){
-      j=18/1;
-      System.out.println("cannot divide cause you know");
-    }
+//     }
+//     catch(YashException e){
+//       j=18/1;
+//       System.out.println("cannot divide cause you know");
+//     }
   
-    catch(Exception e){
-      System.out.println("no possible"+ e);
-    }
+//     catch(Exception e){
+//       System.out.println("no possible"+ e);
+//     }
 
-    System.out.println(j);
-    System.out.println("byebye");
+//     System.out.println(j);
+//     System.out.println("byebye");
+//   }
+// }/
+import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStreamReader;
+
+public class Demo{
+  public static void main(String a[]) throws IOException{
+    System.out.println("enter a number");
+    InputStreamReader in = new InputStreamReader(System.in);
+    BufferedReader bf = new BufferedReader(in);
+
+    int num = Integer.parseInt(bf.readLine());
+    System.out.println(num);
   }
 }
