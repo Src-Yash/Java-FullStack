@@ -44,12 +44,21 @@
 // }
 public class Demo{
   public static void main(String s[]){
-    int i=2;
+    int i=0;
     int j=0;
+    int nums[]=new int[5];
 
-    
+
     try{
       j=18/i;
+      System.out.println(nums[3]);
+      System.out.println(nums[5]);
+    }
+    catch(ArithmeticException e){
+      System.out.println("cannot divide");
+    }
+    catch(ArrayIndexOutOfBoundsException e){
+      System.out.println("stay in your limit");
     }
     catch(Exception e){
       System.out.println("no possible"+ e);
