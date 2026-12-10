@@ -81,18 +81,52 @@
 //   }
 // }/
 // import java.io.BufferedReader;
-import java.io.IOException;
+// import java.io.IOException;
 // import java.io.InputStreamReader;
-import java.util.Scanner;
+// import java.util.Scanner;
+
+// public class Demo{
+//   public static void main(String a[]) throws IOException{
+//     System.out.println("enter a number");
+//     // InputStreamReader in = new InputStreamReader(System.in);
+//     // BufferedReader bf = new BufferedReader(in);
+
+//     Scanner sc =new Scanner(System.in);
+//     int num=sc.nextInt(); 
+//     System.out.println(num);
+//   }
+// }
+
+
+// Threads is a lightweight sub process and the smallest unit of execution 
+// within a program 
+
+
+class A extends Thread{
+  public void run(){
+    for(int i=0;i<5;i++){
+      System.out.println("HI");
+    }
+  }
+}
+class B extends Thread{
+  public void run(){
+    for(int i=0;i<5;i++){
+      System.out.println("HELLO");
+    }
+  }
+}
 
 public class Demo{
-  public static void main(String a[]) throws IOException{
-    System.out.println("enter a number");
-    // InputStreamReader in = new InputStreamReader(System.in);
-    // BufferedReader bf = new BufferedReader(in);
+  public static void main(String a[]){
+    A obj1=new A();
+    B obj2 = new B();
 
-    Scanner sc =new Scanner(System.in);
-    int num=sc.nextInt();
-    System.out.println(num);
+    System.out.println(obj1.getPriority());
+
+    // obj1.start();
+    // obj2.start();
+
+
   }
 }
