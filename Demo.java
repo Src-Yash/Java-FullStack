@@ -31,14 +31,31 @@
 //   }
 // }
 
-@FunctionalInterface 
-interface A{
-  void show();
-}
+// @FunctionalInterface 
+// interface A{
+//   void show();
+// }
 
+// public class Demo{
+//   public static void main(String s[]){
+//     A obj = () -> System.out.println("in show");
+//     obj.show();
+//   }
+// }
 public class Demo{
   public static void main(String s[]){
-    A obj = () -> System.out.println("in show");
-    obj.show();
+    int i=2;
+    int j=0;
+
+    
+    try{
+      j=18/i;
+    }
+    catch(Exception e){
+      System.out.println("no possible"+ e);
+    }
+
+    System.out.println(j);
+    System.out.println("byebye");
   }
 }
