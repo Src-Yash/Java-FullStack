@@ -102,31 +102,52 @@
 // within a program 
 
 
-class A extends Thread{
-  public void run(){
-    for(int i=0;i<5;i++){
-      System.out.println("HI");
-    }
-  }
-}
-class B extends Thread{
-  public void run(){
-    for(int i=0;i<5;i++){
-      System.out.println("HELLO");
-    }
-  }
-}
+// class A extends Thread{
+//   public void run(){
+//     for(int i=0;i<5;i++){
+//       System.out.println("HI");
+//     }
+//   }
+// }
+// class B extends Thread{
+//   public void run(){
+//     for(int i=0;i<5;i++){
+//       System.out.println("HELLO");
+//     }
+//   }
+// }
 
-public class Demo{
-  public static void main(String a[]){
-    A obj1=new A();
-    B obj2 = new B();
+// public class Demo{
+//   public static void main(String a[]){
+//     A obj1=new A();
+//     B obj2 = new B();
 
-    System.out.println(obj1.getPriority());
+//     System.out.println(obj1.getPriority());
 
-    // obj1.start();
-    // obj2.start();
+//     // obj1.start();
+//     // obj2.start();
 
 
-  }
+//   }
+// }
+import java.util.ArrayList;
+import java.util.List;
+
+
+public class Demo {
+   public static void main(String a[]){
+      List<Integer> nums= new ArrayList<Integer>();
+      nums.add(6);
+      nums.add(5);
+      nums.add(4);
+      nums.add(3);
+      nums.add(2);
+
+      for(Object n:nums){
+         int num=(Integer)n;
+         System.out.println(num);
+      }
+
+   
+   }
 }
