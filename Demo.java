@@ -130,23 +130,34 @@
 
 //   }
 // }
-import java.util.ArrayList;
-import java.util.List;
+// import java.util.ArrayList;
+// import java.util.List;
+import java.util.Date;
 
 
 public class Demo {
    public static void main(String a[]){
-      List<Integer> nums= new ArrayList<Integer>();
-      nums.add(6);
-      nums.add(5);
-      nums.add(4);
-      nums.add(3);
-      nums.add(2);
+      // List<Integer> nums= new ArrayList<Integer>();
+      // nums.add(6);
+      // nums.add(5);
+      // nums.add(4);
+      // nums.add(3);
+      // nums.add(2);
 
-      for(Object n:nums){
-         int num=(Integer)n;
-         System.out.println(num);
-      }
+      // for(Object n:nums){
+      //    int num=(Integer)n;
+      //    System.out.println(num);
+      // }
+      // date and time implmentation 
+
+      Date date=new Date();
+      System.out.println(date);
+
+      long time = date.getTime();
+      System.out.println(time);
+
+      java.util.Date sdate=new Date();
+      System.out.println(sdate);
 
    
    }
