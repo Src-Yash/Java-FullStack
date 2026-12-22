@@ -150,14 +150,14 @@ public class Demo {
       // }
       // date and time implmentation 
 
-      Date date=new Date();
-      System.out.println(date);
+      // Date date=new Date();
+      // System.out.println(date);
 
-      long time = date.getTime();
-      System.out.println(time);
+      // long time = date.getTime();
+      // System.out.println(time);
 
-      java.util.Date sdate=new Date();
-      System.out.println(sdate);
+      // java.util.Date sdate=java.util.Date.getDate();
+      // System.out.println(sdate);
 
    
    }
